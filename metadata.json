@@ -1,0 +1,6 @@
+{
+  "name": "Task & Expense Management System",
+  "description": "A comprehensive task, project, and expense management system with role-based access control (Admin, Manager, Employee), custom reporting, and bill uploads.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
